@@ -205,7 +205,7 @@ def render(records, dark, now):
                     f'rx="3.2" ry="6.8" fill="{color}" '
                     f'transform="rotate({angle:.1f} {lx:.1f} {ly:.1f})"/>'
                 )
-            ssvg.append(chr(60) + "/g>")
+            svg.append(chr(60) + "/g>")
 
         label_x = end_x + side * 24
         anchor = "end" if side < 0 else "start"
