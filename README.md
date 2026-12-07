@@ -3,13 +3,24 @@
 
 
 
-Hello 👋
+# Hi, I’m Cristina 👋
 
-I’m Cristina, a backend engineer. I see myself more as fixer. Give me a problem and I will find the solution.
+### Backend engineer. Fixer at heart.
 
+Give me a problem, and I’ll work toward a solution.
 
-<br>
-<br>
+I’m a backend engineer with a problem-solving mindset. “Fixer” is how I
+think of myself: I enjoy understanding what’s wrong and figuring out
+how to make it work.
+
+### 🛠️ Skills
+
+- **Java**
+- **JasperReports**
+
+### 🤝 Connect
+
+Find me on [LinkedIn](https://www.linkedin.com/in/cristinamghita/).
 
 ## &#x1f4c8; GitHub Stats
 
