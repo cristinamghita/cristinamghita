@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi,%20I'm%20Cristina%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20engineer.%20Fixer%20at%20heart.&descAlignY=60&descSize=20" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4AB197&center=true&vCenter=true&width=700&lines=Complex+business+logic.;Stubborn+bugs.;Software+that+needs+to+work.;20%2B+years+of+making+things+work+🔧)](https://github.com/cristinamghita)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4AB197&center=true&vCenter=true&width=700&lines=Complex+business+logic.;Stubborn+bugs.;Software+that+needs+to+work.;17%2B+years+of+making+things+work+🔧)](https://github.com/cristinamghita)
 
 </div>
 
@@ -13,7 +13,7 @@
 **🐞 Complex business logic. Stubborn bugs. Software that needs to work.**  
 That's where I feel at home.
 
-💼 I'm a Senior Software Developer at **metas GmbH**, working on [metasfresh](https://github.com/metasfresh/metasfresh), an open-source ERP system. With **20+ years in software development**, I connect business requirements with the code, data, and workflows behind them.
+💼 I'm a Senior Software Developer at **metas GmbH**, working on [metasfresh](https://github.com/metasfresh/metasfresh), an open-source ERP system. With **17+ years in software development**, I connect business requirements with the code, data, and workflows behind them.
 
 🎯 My approach is simple: **understand the problem, find the cause, make it work—and keep it maintainable.**
 
