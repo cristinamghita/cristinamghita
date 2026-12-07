@@ -1,3 +1,5 @@
+"""Original contribution-tree generator. Python standard library only."""
+
 import calendar
 import json
 import math
@@ -80,17 +82,18 @@ def history(now):
 
 
 def render(records, dark, now):
-    bg = "#0D1717" if dark else "#F6FAF8"
-    ink = "#E2F2ED" if dark else "#173E38"
-    muted = "#A6C2B9" if dark else "#49685F"
-    wood = "#7CADA0" if dark else "#39685B"
+    bg = "#102D28" if dark else "#F4EFE5"
+    ink = "#F4EFE5" if dark else "#183C32"
+    muted = "#B6C9B5" if dark else "#526C59"
+    wood = "#B6A282" if dark else "#715A41"
+    blossom = "#D7A1A8" if dark else "#A65E70"
     leaves = (
-        ["#5FAF99", "#83CFB1", "#B5E4CE"]
+        ["#6C9780", "#8FAE92", "#BED0A6"]
         if dark else
-        ["#216B55", "#36866A", "#5A9F7C"]
+        ["#355D46", "#4F7960", "#729369"]
     )
     n = len(records)
-    height = max(760, 290 + n * 44)
+    height = max(860, 310 + n * 58)
     ground = height - 130
     top = 180
     total = sum(sum(months) for _, months in records)
@@ -129,25 +132,39 @@ def render(records, dark, now):
         15, muted,
     )
 
-    # Roots and trunk are structural, not contribution counts.
-    for direction in (-1, 1):
-        for reach in (46, 90, 138):
+    # Roots and flowers are decorative; foliage density carries the data.
+    for side in (-1, 1):
+        for j, reach in enumerate((80, 145, 215, 290)):
+            depth = 62 - j * 8
+            for fraction, width in ((1, 10 - j * 1.5), (.76, 4), (.46, 1.6)):
+                ex = 500 + side * reach * fraction
+                ey = ground + depth * fraction
+                path(
+                    f"M 500 {ground - 7} "
+                    f"C {500 + side * 28} {ground + 27} "
+                    f"{ex - side * 37:.1f} {ey - 12:.1f} "
+                    f"{ex:.1f} {ey:.1f}", width,
+                )
+            bx = 500 + side * reach * .7
+            by = ground + depth * .8
             path(
-                f"M 500 {ground} "
-                f"Q {500 + direction * reach * .35} {ground + 25} "
-                f"{500 + direction * reach} {ground + 43}",
-                max(2, 7 - reach / 30),
+                f"M {bx:.1f} {by:.1f} "
+                f"Q {bx + side * 18:.1f} {by + 10:.1f} "
+                f"{bx + side * 42:.1f} {min(ground + 66, by + 18):.1f}",
+                1.4,
             )
 
-    path(
-        f"M 500 {ground + 6} "
-        f"C 479 {ground - 110} 518 {top + 150} 500 {top - 35}",
-        15,
+    # A tapered, gently twisting trunk, rather than a uniform stroke.
+    svg.append(
+        f'<path d="M 477 {ground + 12} '
+        f'C 492 {ground - 60} 478 {top + 180} 501 {top - 40} '
+        f'C 498 {top + 180} 524 {ground - 70} 523 {ground + 12} '
+        f'Q 500 {ground - 4} 477 {ground + 12} Z" fill="{wood}"/>'
     )
     path(
-        f"M 501 {ground - 4} "
-        f"C 492 {ground - 120} 523 {top + 130} 500 {top - 35}",
-        3, leaves[0],
+        f"M 498 {ground - 10} "
+        f"C 505 {ground - 110} 489 {top + 140} 501 {top - 29}",
+        1.7, bg,
     )
 
     maximum = max(
@@ -195,23 +212,44 @@ def render(records, dark, now):
                 f'<g><title>{calendar.month_name[month + 1]} '
                 f'{year}: {count:,} contributions</title>'
             )
-            for _ in range(leaf_count):
-                lx = tx + rng.uniform(-20, 20)
-                ly = ty + rng.uniform(-23, 8)
-                angle = rng.uniform(-70, 70)
+            for leaf in range(leaf_count):
+                lx = tx + rng.uniform(-22, 22)
+                ly = ty + rng.uniform(-24, 8)
+                angle = (-1 if leaf % 2 else 1) * rng.uniform(25, 78)
+                size = rng.uniform(.65, 1.1)
                 color = rng.choice(leaves)
                 svg.append(
-                    f'<ellipse cx="{lx:.1f}" cy="{ly:.1f}" '
-                    f'rx="3.2" ry="6.8" fill="{color}" '
-                    f'transform="rotate({angle:.1f} {lx:.1f} {ly:.1f})"/>'
+                    f'<g transform="translate({lx:.1f} {ly:.1f}) '
+                    f'rotate({angle:.1f}) scale({size:.2f})">'
+                    f'<path d="M 0 0 C -11 -7 -10 -20 0 -29 '
+                    f'C 10 -20 11 -7 0 0 Z" fill="{color}"/>'
+                    f'<path d="M 0 -2 Q -1 -14 0 -26 '
+                    f'M 0 -10 L -4 -16 M 0 -16 L 4 -21" '
+                    f'fill="none" stroke="{bg}" stroke-width=".7" '
+                    f'opacity=".65"/>'
                 )
-            svg.append(chr(60) + "/g>")
+                svg.append(chr(60) + '/g>')
+            # A few rose-colored blossoms, purely ornamental.
+            if month in (3, 8):
+                for petal in range(5):
+                    angle = petal * 2 * math.pi / 5
+                    px = tx + 4 * math.cos(angle)
+                    py = ty - 9 + 4 * math.sin(angle)
+                    svg.append(
+                        f'<circle cx="{px:.1f}" cy="{py:.1f}" '
+                        f'r="3.2" fill="{blossom}"/>'
+                    )
+                svg.append(
+                    f'<circle cx="{tx:.1f}" cy="{ty - 9:.1f}" '
+                    f'r="1.8" fill="{ink}"/>'
+                )
+            svg.append(chr(60) + '/g>')
 
         label_x = end_x + side * 24
         anchor = "end" if side < 0 else "start"
         text(label_x, end_y + 4, year, 15, ink, anchor)
         text(label_x, end_y + 24, f"{annual:,}", 12, muted, anchor)
-        svg.append(chr(60) + "/g>")
+        svg.append("</g>")
 
     text(
         500, ground + 81,
@@ -237,6 +275,10 @@ def main():
     # Fetch all history successfully before replacing either image.
     for theme in ("dark", "light"):
         image = render(records, theme == "dark", now)
+        # Reject malformed SVG rather than publishing a broken image.
+        from xml.etree import ElementTree
+        image = image.replace(chr(0x200B), "")
+        ElementTree.fromstring(image)
         (OUTPUT / f"garden-{theme}.svg").write_text(
             image, encoding="utf-8"
         )
