@@ -1604,7 +1604,7 @@
 <text x="286.5" y="169.0" font-size="15" fill="#173E38" text-anchor="end">2025</text>
 <text x="286.5" y="189.0" font-size="12" fill="#49685F" text-anchor="end">541</text>
 <​/g>
-<g><title>2026: 520 calendar contributions</title>
+<g><title>2026: 521 calendar contributions</title>
 <path d="M 500 180.0 Q 593.6 177.0 680.0 122.0" fill="none" stroke="#39685B" stroke-width="3.00" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 532.4 178.1 Q 532.4 149.6 541.8 149.6" fill="none" stroke="#39685B" stroke-width="1.30" stroke-linecap="round" stroke-linejoin="round"/>
 <g><title>January 2026: 121 contributions</title>
@@ -1758,7 +1758,7 @@
 <ellipse cx="664.1" cy="90.8" rx="3.2" ry="6.8" fill="#5A9F7C" transform="rotate(34.0 664.1 90.8)"/>
 <​/g>
 <path d="M 672.8 126.5 Q 672.8 99.2 689.6 99.2" fill="none" stroke="#39685B" stroke-width="1.30" stroke-linecap="round" stroke-linejoin="round"/>
-<g><title>December 2026: 24 contributions</title>
+<g><title>December 2026: 25 contributions</title>
 <ellipse cx="682.8" cy="79.9" rx="3.2" ry="6.8" fill="#36866A" transform="rotate(-32.7 682.8 79.9)"/>
 <ellipse cx="680.2" cy="93.1" rx="3.2" ry="6.8" fill="#36866A" transform="rotate(-32.5 680.2 93.1)"/>
 <ellipse cx="708.5" cy="93.6" rx="3.2" ry="6.8" fill="#36866A" transform="rotate(-52.7 708.5 93.6)"/>
@@ -1771,8 +1771,8 @@
 <ellipse cx="674.9" cy="94.2" rx="3.2" ry="6.8" fill="#36866A" transform="rotate(15.6 674.9 94.2)"/>
 <​/g>
 <text x="704.0" y="126.0" font-size="15" fill="#173E38" text-anchor="start">2026</text>
-<text x="704.0" y="146.0" font-size="12" fill="#49685F" text-anchor="start">520</text>
+<text x="704.0" y="146.0" font-size="12" fill="#49685F" text-anchor="start">521</text>
 <​/g>
-<text x="500.0" y="769.0" font-size="17" fill="#173E38" text-anchor="middle">6,942 calendar contributions · 2015–2026</text>
+<text x="500.0" y="769.0" font-size="17" fill="#173E38" text-anchor="middle">6,943 calendar contributions · 2015–2026</text>
 <text x="500.0" y="794.0" font-size="12" fill="#49685F" text-anchor="middle">Older at the roots · Fuller foliage means more activity · Updated 2026-12-07 UTC</text>
 </g></svg>
