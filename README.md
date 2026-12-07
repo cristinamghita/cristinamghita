@@ -50,31 +50,31 @@ My contributions to **[metasfresh ERP](https://github.com/metasfresh/metasfresh)
 
 ---
 
-## 🌳 My Open-Source Roots
+<h2>🌳 My Open-Source Roots</h2>
 
-Years of contributions, one growing tree.
-
-<!-- TREE SETUP PENDING
-
-This embed is intentionally hidden until your own contribution-tree
-generator produces these two files in your profile repository:
-
-assets/garden/garden-dark.svg
-assets/garden/garden-light.svg
-
-After those files exist, remove this comment wrapper.
+<p>Years of contributions, one growing tree.</p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/garden/garden-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/garden/garden-light.svg">
-    <img src="./assets/garden/garden-light.svg" alt="Cristina's public commit contributions visualized as a growing tree" width="900">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="./assets/garden/garden-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="./assets/garden/garden-light.svg">
+    <img
+      src="./assets/garden/garden-light.svg"
+      alt="Cristina's contribution tree: yearly branches with monthly foliage reflecting GitHub contribution activity."
+      width="100%">
   </picture>
 </p>
 
-END TREE SETUP PENDING -->
-
-[Explore my GitHub contributions](https://github.com/cristinamghita)
+<p align="center">
+  <sub>
+    Older years at the roots. Newer years in the crown.<br>
+    Foliage reflects GitHub calendar contributions—not individual commits.
+  </sub>
+</p>
 
 
 ---
