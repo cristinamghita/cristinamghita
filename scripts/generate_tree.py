@@ -205,13 +205,13 @@ def render(records, dark, now):
                     f'rx="3.2" ry="6.8" fill="{color}" '
                     f'transform="rotate({angle:.1f} {lx:.1f} {ly:.1f})"/>'
                 )
-            svg.append("<​/g>")
+            ssvg.append(chr(60) + "/g>")
 
         label_x = end_x + side * 24
         anchor = "end" if side < 0 else "start"
         text(label_x, end_y + 4, year, 15, ink, anchor)
         text(label_x, end_y + 24, f"{annual:,}", 12, muted, anchor)
-        svg.append("<​/g>")
+        svg.append(chr(60) + "/g>")
 
     text(
         500, ground + 81,
