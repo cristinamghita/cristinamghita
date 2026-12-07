@@ -8,8 +8,6 @@ I’m a Senior Software Developer at **metas GmbH**, working on [metasfresh](htt
 
 My approach is simple: **understand the problem, find the cause, make it work—and keep it maintainable.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/cristinamghita/)
-[![Twitter](https://img.shields.io/badge/Twitter-Profile-informational?style=flat&logo=twitter&logoColor=white&color=1CA2F1)](https://twitter.com/cristinamghita)
 
 ## 🔧 What I Bring
 
@@ -37,9 +35,11 @@ I enjoy the work behind the scenes: understanding how the pieces fit together an
 
 ## 📈 My GitHub Activity
 
-[![Cristina's GitHub Stats](https://github-readme-stats.vercel.app/api?username=cristinamghita&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=4AB097&bg_color=1A2B34)](https://github.com/cristinamghita)
+[Cristina's GitHub](https://github.com/cristinamghita)
 
 ## 🤝 Let’s Connect
 
 Working with Java, open-source ERP, or a problem worth untangling?  
-**[Let’s connect on LinkedIn.](https://www.linkedin.com/in/cristinamghita/)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/cristinamghita/)
+[![Twitter](https://img.shields.io/badge/Twitter-Profile-informational?style=flat&logo=twitter&logoColor=white&color=1CA2F1)](https://twitter.com/cristinamghita)
+
