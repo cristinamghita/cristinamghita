@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=134E4A&height=200&section=header&text=Hi,%20I'm%20Cristina%20👋&fontSize=48&fontColor=F0FDFA&animation=fadeIn&fontAlignY=38&desc=Backend%20engineer.%20Fixer%20at%20heart.&descAlignY=60&descSize=20" alt="Hi, I'm Cristina. Backend engineer. Fixer at heart." />
+<img
+  src="./assets/profile-header.png"
+  alt="Hi, I’m Cristina. Backend engineer. Fixer at heart."
+  width="100%">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4AB197&center=true&vCenter=true&width=700&lines=Complex+business+logic.;Stubborn+bugs.;Software+that+needs+to+work.;17%2B+years+of+making+things+work+🔧)](https://github.com/cristinamghita)
 
@@ -17,7 +20,7 @@ That's where I feel at home.
 
 🎯 My approach is simple: **understand the problem, find the cause, make it work—and keep it maintainable.**
 
-📍 Oradea, Romania 🇷🇴
+🌸 Outside of code, I love flowers, plants, and gardening—so a tree felt like the perfect way to make this profile my own.
 
 ---
 
